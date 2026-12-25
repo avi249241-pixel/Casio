@@ -105,3 +105,7 @@ Binary model weights, caches, and Python virtual environments are intentionally 
 | [FINAL_SECURITY_FINDINGS.md](FINAL_SECURITY_FINDINGS.md) | Gate-by-gate summary and remaining risks |
 | [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md) | Known runtime, OS, and hardware limitations |
 | [inbox_ui/README.md](inbox_ui/README.md) | Standalone read-only Casio Inbox companion guide |
+
+## License
+
+Released under the [MIT License](LICENSE). Third-party model weights (e.g., Qwen2.5 under Apache-2.0) and Python packages remain under their respective licenses.
