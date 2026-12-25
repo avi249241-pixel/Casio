@@ -1,0 +1,313 @@
+{
+  "track": "A",
+  "server": "C:\\Users\\coder\\.gemini\\antigravity\\scratch\\desktop-control\\server.py",
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "dpi_mode": "already_set",
+  "timestamp": "2026-12-22T00:54:01+0530",
+  "passed": 18,
+  "failed": 0,
+  "skipped": 0,
+  "screenshot_paths": [
+    "C:\\Users\\coder\\.gemini\\antigravity\\scratch\\desktop-control\\.captures\\verify_notepad_1115956_1797881023815.jpg",
+    "C:\\Users\\coder\\.gemini\\antigravity\\scratch\\desktop-control\\.captures\\verify_explorer_722142_1797881029959.jpg"
+  ],
+  "checks": [
+    {
+      "name": "py_compile",
+      "status": "PASS",
+      "elapsed_ms": 91.9,
+      "detail": {
+        "files": [
+          "agent_cursor.py",
+          "batch.py",
+          "bg_workers.py",
+          "chatbot_relay.py",
+          "context_store.py",
+          "execution_router.py",
+          "fast_path.py",
+          "hud_app.py",
+          "lane_input.py",
+          "lane_uia.py",
+          "lane_vision.py",
+          "mic_listener.py",
+          "overlay_canvas.py",
+          "safety.py",
+          "security_policy.py",
+          "server.py",
+          "skydive_daemon.py",
+          "usb_integrity.py",
+          "voice_engine.py",
+          "win_manager.py",
+          "verify_all.py"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "name": "raw_stdio_jsonrpc",
+      "status": "PASS",
+      "elapsed_ms": 2830.9,
+      "detail": {
+        "stdout_lines_validated": 3,
+        "tools": [
+          "list_windows",
+          "focus_window",
+          "launch_app",
+          "focus_and_inspect",
+          "get_ui_tree",
+          "find_element",
+          "read_element_text",
+          "screenshot_window",
+          "click_element",
+          "click",
+          "type_text",
+          "press_hotkey",
+          "scroll",
+          "do",
+          "read_active_context",
+          "update_active_context",
+          "speak",
+          "get_active_window_summary",
+          "wait_for_window",
+          "read_clipboard",
+          "annotate_target",
+          "agent_cursor_act",
+          "dispatch_background_task",
+          "get_background_task_status",
+          "switch_project_context",
+          "verify_usb_integrity"
+        ],
+        "dpi_mode": "already_set",
+        "window_count": 4
+      }
+    },
+    {
+      "name": "zero_focus_steal_proof",
+      "status": "PASS",
+      "elapsed_ms": 23.4,
+      "detail": {
+        "fg_before": 851994,
+        "fg_after_hud": 851994,
+        "fg_after_overlay": 851994,
+        "fg_after_bg": 851994,
+        "annotate_ok": true,
+        "bg_dispatch_ok": false,
+        "bg_status": "not_found"
+      }
+    },
+    {
+      "name": "complexity_router_split",
+      "status": "PASS",
+      "elapsed_ms": 0.0,
+      "detail": {
+        "switch_to_notepad": "lane_a",
+        "run_codex_fix_test": "lane_a",
+        "drag_slider_50": "lane_b",
+        "click_canvas_400_300": "lane_b"
+      }
+    },
+    {
+      "name": "mic_listener_echo_gate",
+      "status": "PASS",
+      "elapsed_ms": 381.3,
+      "detail": {
+        "python": "F:\\SkydiveLocal\\offline-node\\.venv\\Scripts\\python.exe",
+        "absent_echo_locked": false,
+        "present_echo_locked": true
+      }
+    },
+    {
+      "name": "security_redaction_and_tamper",
+      "status": "PASS",
+      "elapsed_ms": 5.8,
+      "detail": {
+        "key_scrubbed": true,
+        "tier2_tier": 2,
+        "tier2_requires_code4": true,
+        "verify_clean": "VERIFIED",
+        "verify_tampered": "INTEGRITY_MISMATCH"
+      }
+    },
+    {
+      "name": "bg_worker_worktree_isolation",
+      "status": "PASS",
+      "elapsed_ms": 5.7,
+      "detail": {
+        "compiled": true,
+        "invalid_worker_error": "UNSUPPORTED_WORKER: 'nonexistent_worker' (expected one of ('agy', 'codex', 'opencode'))",
+        "unknown_status": "not_found"
+      }
+    },
+    {
+      "name": "negative_foreground_mismatch",
+      "status": "PASS",
+      "elapsed_ms": 1.7,
+      "detail": {
+        "result": {
+          "ok": false,
+          "error": "FOREGROUND_MISMATCH",
+          "detail": "Expected HWND 65812 ('Program Manager'), got foreground HWND 851994 ('Give Yourself Hands And E...').",
+          "expected_hwnd": 65812,
+          "actual_hwnd": 851994,
+          "actual_title": "Give Yourself Hands And E..."
+        },
+        "tested_other_hwnd": true
+      }
+    },
+    {
+      "name": "capture_pruning_limit_10",
+      "status": "PASS",
+      "elapsed_ms": 851.9,
+      "detail": {
+        "written": 12,
+        "remaining": 10
+      }
+    },
+    {
+      "name": "notepad_two_channel_batch",
+      "status": "PASS",
+      "elapsed_ms": 2597.7,
+      "detail": {
+        "batch_ok": true,
+        "batch_elapsed_ms": 884.5,
+        "uia_text_matched": true,
+        "uia_text_preview": "Skydive-Test \u2014 \u2713 123",
+        "clipboard_restored": true,
+        "screenshot_path": "C:\\Users\\coder\\.gemini\\antigravity\\scratch\\desktop-control\\.captures\\verify_notepad_1115956_1797881023815.jpg",
+        "screenshot_bytes": 29077
+      }
+    },
+    {
+      "name": "calculator_lane1_uia_only",
+      "status": "PASS",
+      "elapsed_ms": 3068.7,
+      "detail": {
+        "screenshot_count": 0,
+        "steps": [
+          {
+            "automation_id": "num7Button",
+            "ok": true,
+            "method": "invoke",
+            "err": null
+          },
+          {
+            "automation_id": "plusButton",
+            "ok": true,
+            "method": "invoke",
+            "err": null
+          },
+          {
+            "automation_id": "num5Button",
+            "ok": true,
+            "method": "invoke",
+            "err": null
+          },
+          {
+            "automation_id": "equalButton",
+            "ok": true,
+            "method": "invoke",
+            "err": null
+          }
+        ],
+        "display_text": "Display is 12"
+      }
+    },
+    {
+      "name": "explorer_lane2_grid_capture",
+      "status": "PASS",
+      "elapsed_ms": 1413.5,
+      "detail": {
+        "ok": true,
+        "path": "C:\\Users\\coder\\.gemini\\antigravity\\scratch\\desktop-control\\.captures\\verify_explorer_722142_1797881029959.jpg",
+        "width": 1280,
+        "height": 680,
+        "original_width": 1920,
+        "original_height": 1020,
+        "window_rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1020,
+          "width": 1920,
+          "height": 1020
+        },
+        "scale": 0.6667,
+        "bytes": 76539,
+        "pruned": 1,
+        "elapsed_ms": 178.9
+      }
+    },
+    {
+      "name": "usb_active_context_roundtrip",
+      "status": "PASS",
+      "elapsed_ms": 647.7,
+      "detail": {
+        "context_dir": "F:\\SkydiveLocal\\context",
+        "updated": "2026-12-22T00:53:50+0530"
+      }
+    },
+    {
+      "name": "speak_voice_and_echo_lock",
+      "status": "PASS",
+      "elapsed_ms": 4412.0,
+      "detail": {
+        "backend": "windows_sapi",
+        "tail_guard_ms": 300,
+        "lock_existed_during": true,
+        "is_speaking_during": true,
+        "is_speaking_after": false
+      }
+    },
+    {
+      "name": "hud_app_launch_and_shutdown",
+      "status": "PASS",
+      "elapsed_ms": 3370.7,
+      "detail": {
+        "window_found": true,
+        "title": "Skydive Mode HUD",
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "desktop_launcher_and_daemon",
+      "status": "PASS",
+      "elapsed_ms": 1959.3,
+      "detail": {
+        "launcher_path": "C:\\Users\\coder\\Desktop\\SkydiveMode\\Start Skydive Mode.cmd",
+        "launcher_exists": true,
+        "daemon_exit_code": 0
+      }
+    },
+    {
+      "name": "agent_cursor_glide_and_yield",
+      "status": "PASS",
+      "elapsed_ms": 101.6,
+      "detail": {
+        "origin": [
+          1088,
+          924
+        ],
+        "target": [
+          1128,
+          964
+        ],
+        "final": [
+          1088,
+          924
+        ],
+        "glide_ok": true,
+        "restored": true,
+        "restored_within_4px": true,
+        "fg_mismatch_error": "FOREGROUND_MISMATCH"
+      }
+    },
+    {
+      "name": "clean_teardown_no_orphans",
+      "status": "PASS",
+      "elapsed_ms": 920.3,
+      "detail": {
+        "orphans": []
+      }
+    }
+  ]
+}

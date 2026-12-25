@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "casio-desktop": {
+      "command": "F:\\SkydiveLocal\\offline-node\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\coder\\Desktop\\Casio\\casio_voice_mcp.py"
+      ],
+      "env": {
+        "CASIO_ROOT": "F:\\Casio",
+        "HF_HUB_OFFLINE": "1",
+        "HF_HUB_CACHE": "F:\\SkydiveLocal\\cache\\huggingface\\hub",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    }
+  }
+}
