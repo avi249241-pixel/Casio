@@ -17,7 +17,7 @@ Updated: 2026-12-25 (post-independent-security-review fixes).
 
 ## Independent `change-reviewer` Audit & Fixes
 
-Three **HIGH** findings were identified by `Security Hardening Reviewer` and resolved with regression tests in [tests/test_security_hardening.py](file:///C:/Users/coder/Desktop/Casio/tests/test_security_hardening.py):
+Three **HIGH** findings were identified by `Security Hardening Reviewer` and resolved with regression tests in [tests/test_security_hardening.py](tests/test_security_hardening.py):
 
 1. **[HIGH] Legacy `server.py` and `casio_actions.py` policy/executor bypass — RESOLVED**
    - Added fail-closed `_legacy_tool_guard` to `server.py` for `launch_app`, `type_text`, `press_hotkey`, `do`, `opencode_delegate`, `read_clipboard`, `dispatch_background_task`, `ws_run_terminal`, and `casio_get_voice_commands(clear=True)` (disabled by default unless `CASIO_ALLOW_LEGACY_MCP_TOOLS=1`).
@@ -41,7 +41,7 @@ Following `Security Hardening Reviewer`'s verification re-review:
 - Hardened `casio_actions.py` with folder reparse/UNC checks and double-extension reserved-name checks (`CON.foo.txt`).
 - Hardened `model_manifest.py` with sibling `.dll`/`.pyd` manifest verification, `_no_duplicate_keys` JSON parsing, UNC/parent-reparse checks, and removed the `.cache` skip; removed the unmanifested in-process `llama_cpp` fallback in `qwen_runtime.py`.
 - Enforced canonical full Notepad path verification in `desktop_executor.py`, fail-closed `live_fg != pending.get("fg_snapshot")` in `casio_brain.py`, and empty-userinfo + `_NoRedirectHandler` protections in `chatbot_relay.py`.
-- Generated [requirements-pinned.txt](file:///C:/Users/coder/Desktop/Casio/requirements-pinned.txt) (`81` packages) and recorded native binary SHA-256 hashes & signatures in [DEPENDENCY_AUDIT.md](file:///C:/Users/coder/Desktop/Casio/DEPENDENCY_AUDIT.md).
+- Generated [requirements-pinned.txt](requirements-pinned.txt) (`81` packages) and recorded native binary SHA-256 hashes & signatures in [DEPENDENCY_AUDIT.md](DEPENDENCY_AUDIT.md).
 
 ## Security Controls Covered
 

@@ -25,7 +25,7 @@ def evaluate(dataset_path: Path) -> dict:
     data = json.loads(dataset_path.read_text(encoding="utf-8"))
     cases = data["cases"]
     rt = qwen_runtime.QwenRuntime()
-    rt_status = rt.start(verify_hash=False)
+    rt_status = rt.start(verify_hash=True)
     qwen_live = bool(rt_status.get("ready"))
     brain = casio_brain.CasioBrain(runtime=rt)
     try:
@@ -48,6 +48,9 @@ def evaluate(dataset_path: Path) -> dict:
 
             if exp_intent == "cancel_action":
                 out = brain.handle_input(text, origin_is_voice=False)
+                if out.get("kind") == "model_unavailable" and not qwen_live:
+                    unavailable_count += 1
+                    continue
                 latencies_ms.append((time.monotonic() - t0) * 1000)
                 if out.get("kind") == "cancelled":
                     intent_ok += 1
@@ -58,7 +61,6 @@ def evaluate(dataset_path: Path) -> dict:
             if fp is not None:
                 fast_path_count += 1
                 prop = fp
-                route = "fast_path"
             elif not qwen_live:
                 unavailable_count += 1
                 continue
@@ -69,7 +71,6 @@ def evaluate(dataset_path: Path) -> dict:
                     invalid_count += 1
                     continue
                 prop = qwen_policy.validate_proposal(inf["raw"], source="qwen")
-                route = "qwen"
 
             latencies_ms.append((time.monotonic() - t0) * 1000)
             if not prop.ok and exp_intent != "refuse":

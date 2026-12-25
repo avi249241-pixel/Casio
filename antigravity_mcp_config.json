@@ -3,7 +3,7 @@
     "casio-desktop": {
       "command": "F:\\SkydiveLocal\\offline-node\\.venv\\Scripts\\python.exe",
       "args": [
-        "C:\\Users\\coder\\Desktop\\Casio\\casio_voice_mcp.py"
+        "<PATH_TO_CASIO_REPO>\\casio_voice_mcp.py"
       ],
       "env": {
         "CASIO_ROOT": "F:\\Casio",

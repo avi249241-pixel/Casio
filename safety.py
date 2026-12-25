@@ -8,7 +8,6 @@ from pathlib import Path
 from typing import Any
 
 import pyautogui
-import win32con
 import win32gui
 import win32security
 

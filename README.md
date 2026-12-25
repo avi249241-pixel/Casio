@@ -81,3 +81,27 @@ $env:HF_HUB_CACHE = 'F:\SkydiveLocal\cache\huggingface\hub'
 4. Say *"Hey Casio, open Notepad and type hello world"* and verify confirmation prompts first, then Notepad opens and receives `"hello world"`.
 5. Say *"Hey Casio, cancel that"* during a pending prompt and confirm nothing executes.
 6. Run `Stop Casio.bat` and confirm the HUD closes cleanly with no lingering processes.
+
+## Model Weights & Python Environment (Not Committed to Git)
+
+Binary model weights, caches, and Python virtual environments are intentionally excluded from Git history:
+
+- **Python environment**: Create a venv and install exact audited versions from [`requirements-pinned.txt`](requirements-pinned.txt) (or core deps from [`requirements.txt`](requirements.txt)).
+- **LLM weights (`Qwen2.5-1.5B-Instruct-GGUF`)**: Official Hugging Face repo `Qwen/Qwen2.5-1.5B-Instruct-GGUF` (revision `91cad51170dc346986eccefdc2dd33a9da36ead9`, SHA-256 verified in [`MODEL_PROVENANCE.md`](MODEL_PROVENANCE.md)).
+- **Speech-to-text cache (`faster-whisper` `tiny.en`)**: Downloaded from `Systran/faster-whisper-tiny.en` into your offline `HF_HUB_CACHE` directory.
+- **MCP config**: Update `<PATH_TO_CASIO_REPO>` in [`antigravity_mcp_config.json`](antigravity_mcp_config.json) before registering with Antigravity.
+
+## Documentation
+
+| Document | Purpose |
+| --- | --- |
+| [SECURITY.md](SECURITY.md) | Security architecture, trust boundaries, and safe removal |
+| [PERMISSIONS.md](PERMISSIONS.md) | Risk tiers, confirmation binding, and revocation |
+| [PRIVACY.md](PRIVACY.md) | Offline data flow, storage locations, and USB risk |
+| [THREAT_MODEL.md](THREAT_MODEL.md) | Threats, mitigations, and residual risks |
+| [MODEL_PROVENANCE.md](MODEL_PROVENANCE.md) | Model hashes, provenance, and quarantine decisions |
+| [DEPENDENCY_AUDIT.md](DEPENDENCY_AUDIT.md) | Installed packages and Authenticode signature status |
+| [SECURITY_TEST_RESULTS.md](SECURITY_TEST_RESULTS.md) | Security review fixes and test evidence |
+| [FINAL_SECURITY_FINDINGS.md](FINAL_SECURITY_FINDINGS.md) | Gate-by-gate summary and remaining risks |
+| [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md) | Known runtime, OS, and hardware limitations |
+| [inbox_ui/README.md](inbox_ui/README.md) | Standalone read-only Casio Inbox companion guide |

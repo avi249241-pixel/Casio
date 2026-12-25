@@ -5,7 +5,6 @@ from __future__ import annotations
 import json
 import os
 import tempfile
-import threading
 import time
 import unittest
 from pathlib import Path
@@ -181,10 +180,16 @@ class TestCasioBrainPipeline(unittest.TestCase):
         # Confirm without pending
         self.assertFalse(brain.handle_input("yes")["ok"])
 
-        # Open Notepad requires confirmation by default, cancel clears it
+        # Open Notepad requires confirmation by default, cancel and abort clear it
         c1 = brain.handle_input("open notepad")
         self.assertEqual(c1["kind"], "confirm")
         self.assertEqual(brain.handle_input("never mind")["kind"], "cancelled")
+        self.assertFalse(brain.handle_input("yes")["ok"])
+        self.assertEqual(ex.calls, [])
+
+        c2 = brain.handle_input("open notepad")
+        self.assertEqual(c2["kind"], "confirm")
+        self.assertEqual(brain.handle_input("Abort.")["kind"], "cancelled")
         self.assertFalse(brain.handle_input("yes")["ok"])
         self.assertEqual(ex.calls, [])
 

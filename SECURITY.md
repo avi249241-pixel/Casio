@@ -4,9 +4,9 @@ Security takes precedence over functionality, performance, convenience, and task
 
 ## Core Principles
 
-1. **Zero trust in AI output**: Every model proposal is untrusted JSON data validated independently by [qwen_policy.py](file:///C:/Users/coder/Desktop/Casio/qwen_policy.py).
+1. **Zero trust in AI output**: Every model proposal is untrusted JSON data validated independently by [qwen_policy.py](qwen_policy.py).
 2. **No unrestricted execution tools**: Casio provides no `execute_command`, `run_shell`, `execute_python`, `run_powershell`, `execute_arbitrary_code`, or `unrestricted_file_access` tool.
-3. **External trusted manifest**: Models cannot authenticate themselves. Only artifacts explicitly listed in `%LOCALAPPDATA%\Casio\trusted_models.json` may load ([model_manifest.py](file:///C:/Users/coder/Desktop/Casio/model_manifest.py)).
+3. **External trusted manifest**: Models cannot authenticate themselves. Only artifacts explicitly listed in `%LOCALAPPDATA%\Casio\trusted_models.json` may load ([model_manifest.py](model_manifest.py)).
 4. **Windows security intact**: Windows Defender, Smart App Control (`VerifiedAndReputablePolicyState = 1`), SmartScreen, UAC, and Code Integrity are never disabled or bypassed.
 5. **Fail-closed defaults**: Unrecognized intents, duplicate JSON keys, extra privilege fields, traversal/ADS/reserved names, elevated targets, terminals, missing manifests, and policy errors are all denied.
 
@@ -63,4 +63,4 @@ flowchart TB
 
 - **Emergency stop**: Press **physical `Esc` twice** within 600 ms, click **STOP** on the HUD, or run `Stop Casio.bat`.
 - **Revoke permissions**: Set `allow_immediate_low_risk: false` in `%LOCALAPPDATA%\Casio\config.json` (already the default) or delete the file; remove entries from `%LOCALAPPDATA%\Casio\trusted_models.json` to block model loading.
-- **Safe removal**: Run `Stop Casio.bat`, remove `antigravity_mcp_config.json` from Antigravity, then delete `C:\Users\coder\Desktop\Casio` and `%LOCALAPPDATA%\Casio` (confirm before deleting USB `F:\Casio`).
+- **Safe removal**: Run `Stop Casio.bat`, remove `antigravity_mcp_config.json` from Antigravity, then delete `<repo-dir>` and `%LOCALAPPDATA%\Casio` (confirm before deleting USB `F:\Casio`).

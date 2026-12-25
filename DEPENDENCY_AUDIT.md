@@ -43,7 +43,7 @@ Environment: `F:\SkydiveLocal\offline-node\.venv\Scripts\python.exe` (Python 3.1
 | `ctranslate2.dll` | `fb99f5ae84ede59e62cff80b0e75f77dd65a56606557b7abd60b9f952d7728a8` | **NotSigned** | — |
 | `tokenizers.pyd` | `cef9accc734aed0f2095ba7c073a48f90cb2f6dfd50e02b22f9f7d75727aadd9` | **NotSigned** | — |
 
-Pinned package freeze (`81` packages): [requirements-pinned.txt](file:///C:/Users/coder/Desktop/Casio/requirements-pinned.txt).
+Pinned package freeze (`81` packages): [requirements-pinned.txt](requirements-pinned.txt).
 
 ## Residual Supply-Chain Risks
 

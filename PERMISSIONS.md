@@ -1,6 +1,6 @@
 # Casio Permission Model
 
-All permissions are enforced deterministically outside the language model in [qwen_policy.py](file:///C:/Users/coder/Desktop/Casio/qwen_policy.py) and [casio_brain.py](file:///C:/Users/coder/Desktop/Casio/casio_brain.py). Default policy is **deny anything not explicitly allowlisted**.
+All permissions are enforced deterministically outside the language model in [qwen_policy.py](qwen_policy.py) and [casio_brain.py](casio_brain.py). Default policy is **deny anything not explicitly allowlisted**.
 
 ## Risk Tiers
 

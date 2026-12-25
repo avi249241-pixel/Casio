@@ -4,6 +4,15 @@ __pycache__/
 *.env
 *.key
 *.log
+*.tmp
+*.bak
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+.pytest_cache/
+_moved_temp/
 artifacts/captures/
 .captures/
 .runtime/
+.DS_Store
+Thumbs.db

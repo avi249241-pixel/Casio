@@ -14,7 +14,6 @@ Pipeline:
 from __future__ import annotations
 
 from collections import deque
-import os
 from pathlib import Path
 import re
 import subprocess
@@ -402,7 +401,7 @@ class CasioBrain:
 
         with self._lock:
             # 1. Cancel / Stop always take absolute priority
-            if key in {"cancel", "stop", "cancel that", "never mind", "nevermind", "stop what you re doing", "no", "nope"}:
+            if key in {"cancel", "stop", "abort", "cancel that", "never mind", "nevermind", "stop what you re doing", "no", "nope"}:
                 out = self._cancel_pending()
                 trace.update(route="control", intent="cancel_action", ok=True, latency_ms=round((time.monotonic() - t0) * 1000, 1))
                 out["diagnostic"] = self._record_diag(trace)
